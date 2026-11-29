@@ -1,0 +1,65 @@
+{
+ "name": "r05-ajwa-or-sukkary",
+ "music": "audio/track2.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/products/03-ajwa-madina/03-ajwa-madina-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "عجوة ولا سكري؟",
+   "sub": "اكتب اختيارك في التعليقات",
+   "dur": 2.8
+  },
+  {
+   "type": "photo",
+   "img": "images/products/03-ajwa-madina/03-ajwa-madina-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "فريق العجوة",
+   "sub": "طرية وغنية بالطعم",
+   "dur": 2.4
+  },
+  {
+   "type": "photo",
+   "img": "images/products/01-sukkary-rutab/01-sukkary-rutab-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "فريق السكري",
+   "sub": "ذهب الصحراء الحلو",
+   "dur": 2.4
+  },
+  {
+   "type": "photo",
+   "img": "images/products/06-medjool/06-medjool-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "ولا المجدول؟",
+   "sub": "حبة كبيرة ولذيذة",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "كلها عندنا بالجملة",
+   "sub": "علّق باختيارك وشارك ربعك",
+   "button": "اطلب الحين",
+   "dur": 3.2
+  }
+ ]
+}

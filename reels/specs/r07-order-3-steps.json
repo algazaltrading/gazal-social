@@ -1,0 +1,59 @@
+{
+ "name": "r07-order-3-steps",
+ "music": "audio/track1.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/products/05-safawi/05-safawi-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "طلبيتك بـ3 خطوات",
+   "sub": "تمور وصحون ذهبية بالجملة",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/products/01-sukkary-rutab/01-sukkary-rutab-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "1. أرسل الصنف والكمية",
+   "sub": "على الواتساب",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/baklava_round.png",
+   "title": "2. نأكد السعر والموعد",
+   "sub": "عرض سعر خاص بطلبيتك",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/products/07-khalas-qassim/07-khalas-qassim-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "3. نوصلها لك",
+   "sub": "لكل إمارات الدولة",
+   "dur": 2.3
+  },
+  {
+   "type": "cta",
+   "title": "ابدأ طلبيتك اليوم",
+   "sub": "مستودعنا: عجمان – الصناعية 2",
+   "button": "راسلنا واتساب",
+   "dur": 3.2
+  }
+ ]
+}

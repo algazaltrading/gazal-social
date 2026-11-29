@@ -1,0 +1,48 @@
+{
+ "name": "r06-bakery-display",
+ "music": "audio/track3.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/plates-raw/truffles.png",
+   "title": "حلوياتك تستاهل عرض أحلى",
+   "sub": "لأصحاب المخابز والكافيهات",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/truffles.png",
+   "title": "صواني مستطيلة",
+   "sub": "للشوكولاتة والترافل",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/fingers_round.png",
+   "title": "صحون دائرية مزخرفة",
+   "sub": "للأصابع والبسبوسة",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/kunafa_oval.png",
+   "title": "صحون بيضاوية",
+   "sub": "للكنافة والبقلاوة",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/cupcakes.png",
+   "title": "صواني مربعة",
+   "sub": "للكب كيك",
+   "dur": 2.2
+  },
+  {
+   "type": "cta",
+   "title": "زبونك يشتري بعيونه",
+   "sub": "صحون ذهبية بالجملة بتكلفة بسيطة",
+   "button": "اطلب عينة وعرض سعر",
+   "dur": 3.2
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "name": "r01-golden-plates",
+ "music": "audio/track1.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/plates-raw/baklava_oval.png",
+   "title": "الشكل يبيع قبل الطعم",
+   "sub": "صحون الغزال الذهبية",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/baklava_round.png",
+   "title": "بقلاوة",
+   "sub": "إطلالة فاخرة من أول نظرة",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/kunafa_oval.png",
+   "title": "كنافة",
+   "sub": "تقديم يليق بمحلك",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/cupcakes.png",
+   "title": "كب كيك",
+   "sub": "مقاسات وأشكال متعددة",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/truffles.png",
+   "title": "شوكولاتة",
+   "sub": "بتكلفة بسيطة على مشروعك",
+   "dur": 2.2
+  },
+  {
+   "type": "cta",
+   "title": "توريد بالجملة",
+   "sub": "للمخابز والمطاعم ومحلات الحلويات",
+   "button": "اطلب عرض سعر",
+   "dur": 3.2
+  }
+ ]
+}

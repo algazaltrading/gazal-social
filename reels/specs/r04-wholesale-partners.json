@@ -1,0 +1,58 @@
+{
+ "name": "r04-wholesale-partners",
+ "music": "audio/track1.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/products/04-saqai-malaki/04-saqai-malaki-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "عندك محل أو فندق؟",
+   "sub": "هذا الريل لك",
+   "dur": 2.6
+  },
+  {
+   "type": "text",
+   "bg": "images/products/06-medjool/06-medjool-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "ليش الغزال؟",
+   "lines": [
+    "كميات كبيرة بأسعار الجملة",
+    "أصناف متعددة ومتوفرة",
+    "تغليف حسب طلبك",
+    "توصيل لكل الإمارات"
+   ],
+   "dur": 4.0
+  },
+  {
+   "type": "photo",
+   "img": "images/products/02-sukkary-muftil/02-sukkary-muftil-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "خبرة من 1988",
+   "sub": "في تجارة الجملة والتمور",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "خلنا شركاء نجاح",
+   "sub": "للتعاون التجاري والطلبات الكبيرة",
+   "button": "تواصل معنا",
+   "dur": 3.2,
+   "phone": "+971 50 888 6421"
+  }
+ ]
+}

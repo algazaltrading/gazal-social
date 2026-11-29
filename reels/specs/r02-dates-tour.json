@@ -1,0 +1,122 @@
+{
+ "name": "r02-dates-tour",
+ "music": "audio/track2.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/products/06-medjool/06-medjool-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "8 أصناف… وجهة وحدة",
+   "sub": "تمور الغزال بالجملة",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/products/01-sukkary-rutab/01-sukkary-rutab-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "سكري رطب",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/02-sukkary-muftil/02-sukkary-muftil-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "سكري مفتل",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/03-ajwa-madina/03-ajwa-madina-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "عجوة المدينة",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/04-saqai-malaki/04-saqai-malaki-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "صقعي ملكي",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/05-safawi/05-safawi-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "صفاوي",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/06-medjool/06-medjool-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "مجدول",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/07-khalas-qassim/07-khalas-qassim-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "خلاص القصيم",
+   "dur": 1.7
+  },
+  {
+   "type": "photo",
+   "img": "images/products/08-dibs-safa/08-dibs-safa-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "دبس التمر صفا",
+   "dur": 1.7
+  },
+  {
+   "type": "cta",
+   "title": "أي صنف تبي؟",
+   "sub": "أوزان من نص كيلو إلى 5 كيلو",
+   "button": "راسلنا واتساب",
+   "dur": 3.2
+  }
+ ]
+}

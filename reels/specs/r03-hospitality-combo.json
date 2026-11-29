@@ -1,0 +1,66 @@
+{
+ "name": "r03-hospitality-combo",
+ "music": "audio/track3.m4a",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "images/products/07-khalas-qassim/07-khalas-qassim-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "ضيافتك كاملة",
+   "sub": "تمر فاخر وصحن ذهبي",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/products/03-ajwa-madina/03-ajwa-madina-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "تمور مختارة",
+   "sub": "للفنادق والشركات والمجالس",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/baklava_oval.png",
+   "title": "وتقديم يلفت النظر",
+   "sub": "صحون ذهبية للحلويات",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/products/01-sukkary-rutab/01-sukkary-rutab-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "سكري رطب",
+   "sub": "من أجود المزارع",
+   "dur": 2.2
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/fingers_round.png",
+   "title": "كل شي من مكان واحد",
+   "sub": "توريد بالجملة داخل الإمارات",
+   "dur": 2.3
+  },
+  {
+   "type": "cta",
+   "title": "جهز ضيافتك معنا",
+   "sub": "تمور وصحون ذهبية بالجملة",
+   "button": "راسلنا واتساب",
+   "dur": 3.2
+  }
+ ]
+}
