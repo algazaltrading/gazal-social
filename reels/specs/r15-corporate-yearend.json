@@ -1,0 +1,66 @@
+{
+ "name": "r15-corporate-yearend",
+ "music": "audio/track1.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {
+   "type": "hook",
+   "img": "images/products/06-medjool/06-medjool-p2-fullphoto-post.jpg",
+   "title": "شركتك تجهّز ضيافة نهاية السنة؟",
+   "sub": "تمور فاخرة بكميات الشركات",
+   "dur": 2.4,
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "images/products/06-medjool/06-medjool-p2-fullphoto-post.jpg",
+   "title": "مجدول فاخر",
+   "sub": "حبة كبيرة تشرّف ضيوفك",
+   "dur": 2.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-box_c.jpg",
+   "title": "علب أنيقة جاهزة",
+   "sub": "للمكاتب والاجتماعات والهدايا",
+   "dur": 2.3,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-open_dates_c.jpg",
+   "title": "تعبئة بعناية",
+   "sub": "نفس الجودة في كل علبة",
+   "dur": 2.3,
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "اطلب عرض سعر لشركتك",
+   "sub": "توريد لكل إمارات الدولة",
+   "button": "اطلب عرض سعر واتساب",
+   "dur": 3.2
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "name": "r12-kunafa-shop-plates",
+ "music": "audio/track1.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {
+   "type": "hook",
+   "img": "images/plates-raw/baklava_oval.png",
+   "title": "عندك محل كنافة وبقلاوة؟",
+   "sub": "صحنك الذهبي يبيع قبلك",
+   "dur": 2.4
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/kunafa_oval.png",
+   "title": "كنافة على صحن ذهبي",
+   "sub": "لمعة تجذب عين الزبون",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/plates-raw/baklava_round.png",
+   "title": "بقلاوة مرتبة وفخمة",
+   "sub": "مقاسات للعرض والطلبات",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/clients/grand-bake/gb-carousel-3-wide.jpg",
+   "title": "هكذا يعرضها عملاؤنا",
+   "sub": "محلات حلويات في الإمارات",
+   "dur": 2.3,
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "صحون ذهبية بالجملة",
+   "sub": "للمخابز ومحلات الحلويات",
+   "button": "اطلب عرض سعر واتساب",
+   "dur": 3.2
+  }
+ ]
+}

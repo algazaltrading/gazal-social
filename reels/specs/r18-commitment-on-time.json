@@ -1,0 +1,50 @@
+{
+ "name": "r18-commitment-on-time",
+ "music": "audio/track1.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {
+   "type": "hook",
+   "img": "images/team/raw-van_c.jpg",
+   "title": "تاجر؟ مورّدك يتأخر عليك؟",
+   "sub": "عندنا الموعد التزام",
+   "dur": 2.4,
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-tray.jpg",
+   "title": "كل طلبية تتجهز بعناية",
+   "sub": "فرز وتعبئة حسب الكمية",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-pallet1.jpg",
+   "title": "تغليف آمن قبل الشحن",
+   "sub": "بضاعتك توصل سليمة",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-van_c.jpg",
+   "title": "وتوصل في موعدها",
+   "sub": "لكل إمارات الدولة",
+   "dur": 2.3,
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "خبرة في الجملة منذ 1988",
+   "sub": "للتعاون التجاري والطلبات الكبيرة",
+   "button": "راسلنا واتساب",
+   "dur": 3.2
+  }
+ ]
+}

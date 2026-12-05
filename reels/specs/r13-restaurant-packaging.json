@@ -1,0 +1,46 @@
+{
+ "name": "r13-restaurant-packaging",
+ "music": "audio/track2.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {
+   "type": "hook",
+   "img": "images/team/raw-film3.jpg",
+   "title": "عندك مطعم أو مطبخ توصيل؟",
+   "sub": "تغليفك يوصّل أكلك سليم",
+   "dur": 2.4
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-film1.jpg",
+   "title": "رولات تغليف شفافة",
+   "sub": "آمنة للأغذية وبكميات الجملة",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-pallet2.jpg",
+   "title": "متوفرة في مستودعنا",
+   "sub": "جاهزة للطلبات الكبيرة",
+   "dur": 2.3
+  },
+  {
+   "type": "photo",
+   "img": "images/team/raw-van_c.jpg",
+   "title": "توصل لمطعمك",
+   "sub": "داخل الإمارات",
+   "dur": 2.3,
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "مواد تغليف بالجملة",
+   "sub": "للمطاعم والمطابخ والفنادق",
+   "button": "اطلب عرض سعر واتساب",
+   "dur": 3.2
+  }
+ ]
+}

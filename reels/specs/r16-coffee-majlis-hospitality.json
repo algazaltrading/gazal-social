@@ -1,0 +1,58 @@
+{
+ "name": "r16-coffee-majlis-hospitality",
+ "music": "audio/track2.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {
+   "type": "hook",
+   "img": "images/products/04-saqai-malaki/04-saqai-malaki-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "عندك فندق أو مجلس ضيافة؟",
+   "sub": "القهوة ما تكمل بدون تمر",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/products/05-safawi/05-safawi-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    640
+   ],
+   "title": "صفاوي طري",
+   "sub": "رفيق القهوة في كل مجلس",
+   "dur": 2.6
+  },
+  {
+   "type": "photo",
+   "img": "images/products/07-khalas-qassim/07-khalas-qassim-p2-fullphoto-post.jpg",
+   "crop": [
+    0,
+    160,
+    930,
+    640
+   ],
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "title": "لمّة الأهل حول الدلّة",
+   "sub": "ضيافة تبقى في الذاكرة",
+   "dur": 2.8,
+   "mode": "top"
+  },
+  {
+   "type": "cta",
+   "title": "جهّز ضيافة ضيوفك معنا",
+   "sub": "تمور فاخرة للفنادق والمجالس",
+   "button": "اطلب عرض سعر واتساب",
+   "dur": 3.2
+  }
+ ]
+}
