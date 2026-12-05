@@ -75,6 +75,40 @@
    "canva": "DAHc2FJLW9s",
    "topic": "stuffed dates sizes",
    "cta": "CALL"
+  },
+  {
+   "type": "carousel",
+   "canva": [
+    "DAHc2Jc_sf8",
+    "DAHc2F8g8so",
+    "DAHc2OUmiBQ"
+   ],
+   "style": "white modern marble",
+   "ig_media_id": "17926916994221244",
+   "topic": "stuffed dates made to order (type/filling/open quantity/packing, bring your own boxes)"
+  },
+  {
+   "type": "post",
+   "canva": "DAHc2AGIJPw",
+   "ig_media_id": "17925733191525944",
+   "topic": "dates section: all varieties in 250g/500g/3kg/5kg (real photos)"
+  },
+  {
+   "type": "story",
+   "canva": "DAHc2KSUHko"
+  },
+  {
+   "type": "story",
+   "canva": "DAHc2JZq1mU"
+  },
+  {
+   "type": "google_business_post",
+   "topic": "dates section weights"
+  },
+  {
+   "type": "google_business_post_updated",
+   "post": "3792142892386935263",
+   "topic": "stuffed dates made to order"
   }
  ],
  "hashtags_used": {
@@ -100,5 +134,8 @@
    "#دبي"
   ]
  },
- "notes": "Canva AI design wrote 1984 instead of 1988 and reversed the phone number — always proofread Canva text. Canva landscape resize broke layout; use 4:5 for GBP. Stuffed-dates visuals are AI images Nasser approved (5 Dec) for the stuffed-dates line; sizes shown as small/medium/large/gift box (no piece counts — confirm real sizes with team)."
+ "notes": "Canva AI design wrote 1984 instead of 1988 and reversed the phone number — always proofread Canva text. Canva landscape resize broke layout; use 4:5 for GBP. Stuffed-dates visuals are AI images Nasser approved (5 Dec) for the stuffed-dates line; sizes shown as small/medium/large/gift box (no piece counts — confirm real sizes with team).",
+ "to_delete_manually": "IG carousel 18356373016267567 (wrong 'sizes' = plates) — API delete needs instagram_manage_contents permission",
+ "product_facts": "Dates section: all varieties packed in 250g, 500g, 3kg, 5kg. Stuffed dates: made to order, open quantity, for traders/events/shops/homes; customer picks date type, filling, quantity, packing; can bring own boxes.",
+ "index_sheet": "https://docs.google.com/spreadsheets/d/1KeeyrG28cRILW4zj6ly1qeCKu1tXgTo4GXTUnwPt0_Q"
 }
