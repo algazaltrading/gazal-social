@@ -1,0 +1,13 @@
+{
+ "name": "r20-wholesale-price-any-qty",
+ "music": "audio/track2.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {"type": "hook", "img": "images/showroom-enh/showroom_91.jpg", "title": "مستلزمات بيتك بسعر التاجر؟", "sub": "حتى لو تاخذ مفرّق", "dur": 2.4},
+  {"type": "photo", "img": "images/showroom-enh/showroom_89.jpg", "focus": [0.3, 0.5], "title": "منظفات وكلينكس وأكياس", "sub": "لبيتك ومكتبك كل شهر", "dur": 2.2},
+  {"type": "photo", "img": "images/showroom-enh/showroom_90.jpg", "title": "علب وأكياس حفظ الطعام", "sub": "بالكمية اللي تباها", "dur": 2.2},
+  {"type": "photo", "img": "images/dates-enh/raw-open_dates_c.jpg", "title": "وتمرك من نفس المكان", "sub": "بسعر الجملة", "dur": 2.2},
+  {"type": "photo", "img": "images/showroom-enh/showroom_92.jpg", "focus": [0.35, 0.5], "title": "طلبية وحدة ومورّد واحد", "sub": "للتاجر وللبيت", "dur": 2.3},
+  {"type": "cta", "title": "زورونا في عجمان – الصناعية 2", "sub": "الاثنين – السبت · 8 ص – 5 م", "button": "راسلنا واتساب", "dur": 3.0}
+ ]
+}
