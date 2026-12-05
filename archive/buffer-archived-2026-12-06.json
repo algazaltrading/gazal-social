@@ -1,0 +1,1213 @@
+[
+ {
+  "id": "6b0afe7bb9b186a7f7bb298a",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "السكري رطب من المملكة العربية السعودية 🌴\nالأوزان المتوفرة: نصف كيلو، 1 كيلو، 1.5 كيلو، 3 كيلو، 5 كيلو.\nمتوفر بكميات كبيرة للجملة.\n\nاطلب عرض سعر لطلبيتك:\nواتساب:\n‎+971 6 743 6024‎\n\n#سكري #رطب #تمور #عجمان #تمور_بالجملة",
+  "dueAt": "2026-11-30T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:16:59.090Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/01-sukkary-rutab/01-sukkary-rutab-p2-fullphoto-post-llc.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/01-sukkary-rutab/01-sukkary-rutab-p2-fullphoto-post-llc.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "السكري رطب",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe7d4ebef2b6d4eba62a",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "الأسعار تتغير حسب الموسم والكمية، لذلك نعطيك عرض سعر خاصاً بكل طلبية 🌴\nأرسل لنا الصنف والوزن والكمية ونرد عليك.\n\nاطلب عرض سعر لطلبيتك:\nواتساب:\n‎+971 6 743 6024‎\n\n#تمور #عجمان #طلبات_الجملة #الغزال",
+  "dueAt": "2026-12-01T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:17:01.560Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g03-post-request-quote.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g03-post-request-quote.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "اطلب عرض سعر لطلبيتك",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0be958c7ca1e95efba5bb1",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "عيد الاتحاد الـ55 🇦🇪\n\nبمناسبة عيد الاتحاد، تتقدم مؤسسة الغزال التجارية بأصدق التهاني والتبريكات إلى قيادتنا الرشيدة وشعب الإمارات الكريم.\nكل عام والإمارات بخير، وعزّ ورفعة دائمة.\n\n#عيد_الاتحاد #عيد_الاتحاد_55 #الإمارات #مؤسسة_الغزال",
+  "dueAt": "2026-12-02T05:07:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-29T08:59:04.878Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week3-styles/p08-eid-al-etihad-55.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week3-styles/p08-eid-al-etihad-55.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "تهنئة عيد الاتحاد الـ55 من مؤسسة الغزال التجارية",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe7fb9b186a7f7bb33b3",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "السكري مفتل من المملكة العربية السعودية 🌴\nالأوزان المتوفرة: نصف كيلو، 1 كيلو، 1.5 كيلو، 3 كيلو، 5 كيلو.\nمتوفر بكميات كبيرة للجملة.\n\nاطلب عرض سعر لطلبيتك:\nواتساب:\n‎+971 6 743 6024‎\n\n#سكري #مفتل #تمور #عجمان #تمور_بالجملة",
+  "dueAt": "2026-12-02T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:17:03.935Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/02-sukkary-muftil/02-sukkary-muftil-p1-spec-post-llc.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/02-sukkary-muftil/02-sukkary-muftil-p1-spec-post-llc.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "السكري مفتل",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0c1b10ddde5ee10f26411a",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "8 أصناف… ووجهة وحدة 🌴\nسكري رطب، سكري مفتل، عجوة المدينة، صقعي ملكي، صفاوي، مجدول، خلاص القصيم، ودبس التمر صفا.\nأوزان من نص كيلو إلى 5 كيلو، وبكميات الجملة للمحلات والفنادق والشركات.\n\n📩 واتساب: +971 6 743 6024\n💬 أي صنف تحب أكثر؟ قول لنا في التعليقات\n\n#تمور_الامارات #تمور_بالجملة #تمور_فاخرة #ضيافة #uaebusiness",
+  "dueAt": "2026-12-02T16:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-29T12:31:12.038Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "VideoAsset",
+    "id": null,
+    "type": "video",
+    "mimeType": "video/mp4",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/videos/reels/r02-dates-tour.mp4",
+    "thumbnail": "https://images.buffer.com/thumbnail/bWQMH8QKSBlj-uB1q7_OXV6YW27aSz91gvxvUDOTJ5o?url=https%3A%2F%2Fraw.githubusercontent.com%2Falgazaltrading%2Fgazal-social%2Fmain%2Fvideos%2Freels%2Fr02-dates-tour.mp4&offset=1200",
+    "video": {
+     "durationMs": 15367,
+     "containerFormat": null,
+     "videoCodec": "h264",
+     "frameRate": null,
+     "title": "Untitled Video",
+     "thumbnailOffset": 1200
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe8487a1e2d7ec76d561",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "عجوة المدينة من المملكة العربية السعودية 🌴\nالأوزان المتوفرة: نصف كيلو، 1 كيلو، 1.5 كيلو، 3 كيلو، 5 كيلو.\nمتوفرة بكميات كبيرة للجملة.\n\nاطلب عرض سعر لطلبيتك:\nواتساب:\n‎+971 6 743 6024‎\n\n#عجوة #عجوة_المدينة #تمور #عجمان",
+  "dueAt": "2026-12-04T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:17:08.625Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/03-ajwa-madina/03-ajwa-madina-p3-split-post.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/03-ajwa-madina/03-ajwa-madina-p3-split-post.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "عجوة المدينة",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0be95a247644ad4c4151e5",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "اطلب تمورك بـ 3 خطوات بسيطة 🌴\n\n1️⃣ أرسل لنا الصنف والوزن والكمية\n2️⃣ نؤكد لك السعر وموعد التوصيل\n3️⃣ نوصلها لك\n\nواتساب: +971 50 888 6421\nهاتف: +971 6 743 6024\n\n#تمور #اطلب_الآن #عجمان #الإمارات #مؤسسة_الغزال",
+  "dueAt": "2026-12-04T16:07:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-29T08:59:06.905Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week3-styles/p09-order-whatsapp.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week3-styles/p09-order-whatsapp.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "اطلب بثلاث خطوات عبر الواتساب",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe86c2294c5dfcdcba88",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "دبس التمر صفا، دبس تمر طبيعي 100% 🌴\nالعبوات المتوفرة: 450 جم، 950 جم، 1,500 جم، 25 كجم.\nمتوفر بكميات كبيرة للجملة.\n\nاطلب عرض سعر لطلبيتك:\nواتساب:\n‎+971 6 743 6024‎\n\n#دبس_التمر #صفا #تمور #عجمان",
+  "dueAt": "2026-12-05T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:17:10.818Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/08-dibs-safa/08-dibs-safa-p2-fullphoto-post-llc.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/products/08-dibs-safa/08-dibs-safa-p2-fullphoto-post-llc.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "دبس التمر صفا",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dc96deb644351e12110",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-06T15:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:21.603Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e6-story-khalas-premium.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e6-story-khalas-premium.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1920,
+     "altText": "خلاص القصيم الفاخر",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0dbbb6607a93b662b09203",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "لأصحاب محلات الحلويات: هكذا يظهر العرض على صحون الغزال الذهبية 👇\n\nمن زياراتنا لعملائنا: جراند بيك للحلويات والمعجنات، فرع الحميدية في عجمان.\nنورّد لهم بشكل دوري صحوناً وصوانيَ ذهبية بمقاسات مختلفة، وعلباً بلاستيكية آمنة للأغذية، بنفس المعايير في كل طلبية.\n\nشكراً لجراند بيك على الثقة 🤝\n\nواتساب:\nhttps://wa.me/97167436024\n\n#صحون_ذهبية #مستلزمات_المخابز #اصحاب_المخابز #حلويات_عجمان #bakerysupplies",
+  "dueAt": "2026-12-06T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-30T18:08:54.327Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": {
+   "message": "Instagram flagged this post as potential spam. Please edit the content and try again."
+  },
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-1-cover.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-1-cover.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "جراند بيك × الغزال – حلويات على صحون الغزال الذهبية",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "grandbakesp",
+       "x": 0.5,
+       "y": 0.4
+      },
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.7
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-2-front1.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-2-front1.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "واجهة جراند بيك – فرع الحميدية عجمان",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "grandbakesp",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-3-wide.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-3-wide.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "حلويات جراند بيك على صواني الغزال الذهبية",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-4-coop.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-4-coop.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "رفوف عرض الحلويات على صحون ذهبية",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-5-boxes.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/clients/grand-bake/gb-carousel-5-boxes.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1350,
+     "altText": "علب بلاستيك آمنة للأغذية من الغزال",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dc8c2c05b6cf4a5ab07",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "خلاص القصيم الفاخر من المملكة العربية السعودية 🌴\nالعبوات المتوفرة: نصف كيلو و1 كيلو.\nمتوفر بكميات كبيرة للجملة.\n\nاطلب عرض سعر لطلبيتك:\nواتساب: +971 6 743 6024\n\n#خلاص #خلاص_القصيم #تمور #عجمان #تمور_بالجملة",
+  "dueAt": "2026-12-06T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:20.817Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/d6-post-khalas-premium.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/d6-post-khalas-premium.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "خلاص القصيم الفاخر",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe8c4ebef2b6d4ebb4ba",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-07T08:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:17:16.951Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": {
+   "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  },
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g08-story-warehouse-address.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g08-story-warehouse-address.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1920,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dc964285fb3373d581f",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-07T15:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:21.952Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e2-story-medjool-jordan.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e2-story-medjool-jordan.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1920,
+     "altText": "المجدول من الأردن",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dca5e276ead9fd8520c",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-08T15:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:22.346Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e3-story-how-to-order.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e3-story-how-to-order.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1920,
+     "altText": "كيف تطلب",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe8287a1e2d7ec76d1ed",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "خبرة تجارية منذ 1988 🌴\nمؤسسة الغزال التجارية في تجارة الجملة والتمور والتعبئة والتغليف.\n\n—\nTrading experience since 1988 🌴\nAl Gazal Trading: wholesale dates, food packaging and disposables, for businesses and homes across the UAE.\n\n📲 اطلب عرض سعر على الواتساب | Request a quote on WhatsApp:\nhttps://wa.me/97167436024\n\n🤝 الكميات الكبيرة والتعاون التجاري | Bulk & B2B:\nhttps://wa.me/971508886421\n\n@algazaltradingest\n\n#لوجستيات_الامارات #تجارة_الجملة #UAESuppliers #B2BUAE #منذ_1988",
+  "dueAt": "2026-12-08T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:17:06.102Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g01-post-since-1988-llc.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g01-post-since-1988-llc.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "خبرة تجارية منذ 1988",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b10453ae0c407474016ad53",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-08T16:20:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-12-02T16:20:10.052Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g01-post-since-1988-llc.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g01-post-since-1988-llc.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "خبرة تجارية منذ 1988",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0bbb3b5d4376bde308bb3b",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "تمور فاخرة مختارة بعناية من مؤسسة الغزال التجارية 🌴\n\nنوفّر أصناف متنوعة من التمور بكميات الجملة للمحلات، الفنادق، المطاعم، الشركات وموزعي الهدايا والضيافة.\n\n🤝 نبحث عن شركاء نجاح ونرحب بالتعاون التجاري\n\n📞 للتواصل وطلبات الجملة: +971 50 888 6421\n📧 alghazaltrading@gmail.com\n\n#تمور #تمور_فاخرة #تمور_الإمارات #تمور_جملة #مؤسسة_الغزال #الإمارات #ضيافة #هدايا #dates #UAE #wholesale",
+  "dueAt": "2026-12-08T16:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-29T05:42:19.027Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": {
+   "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  },
+  "assets": [
+   {
+    "__typename": "VideoAsset",
+    "id": null,
+    "type": "video",
+    "mimeType": "video/mp4",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/videos/gazal-reel-wholesale-partners.mp4",
+    "thumbnail": "https://images.buffer.com/thumbnail/xcpOOLyeX7icMTXCsq1FbZOCv3wU1NEezOzR5JuQZqg?url=https%3A%2F%2Fraw.githubusercontent.com%2Falgazaltrading%2Fgazal-social%2Fmain%2Fvideos%2Fgazal-reel-wholesale-partners.mp4&offset=4500",
+    "video": {
+     "durationMs": 21600,
+     "containerFormat": null,
+     "videoCodec": "h264",
+     "frameRate": null,
+     "title": "Untitled Video",
+     "thumbnailOffset": 4500
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dcac2c05b6cf4a5ab53",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-09T15:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:22.671Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e4-story-dibs-uae.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e4-story-dibs-uae.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1920,
+     "altText": "دبس التمر صفا",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dc95d4376bde3df9214",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "موسم التمور، اطلب مبكراً 🌴\nاحجز طلبيتك مبكراً لتضمن توفر الصنف والكمية التي تحتاجها.\n\n—\nDates season is here, order early 🌴\nBook your order early to secure the variety and quantity you need.\n\n📲 واتساب للطلب | WhatsApp orders:\nhttps://wa.me/97167436024\n\n🤝 الكميات الكبيرة والتعاون التجاري | Bulk & B2B:\nhttps://wa.me/971508886421\n\n@algazaltradingest\n\n#تغليف #موسم_التمور #ضيافة_رمضان #DatesWholesale #RamadanUAE",
+  "dueAt": "2026-12-09T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:21.194Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/d7-post-season.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/d7-post-season.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "موسم التمور اطلب مبكراً",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b10453ae0c407474016ade9",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-09T16:20:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-12-02T16:20:10.665Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/d7-post-season.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/d7-post-season.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "موسم التمور",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0b4dcb5d4376bde3df923e",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-10T15:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T21:55:23.002Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e5-story-big-orders.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/week2/e5-story-big-orders.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1920,
+     "altText": "طلبية كبيرة",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b0afe725b62080e00248821",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "زورونا في مستودعنا بعجمان 🌴\nالصناعية 2 – شارع الحسن بن الهيثم\nأسعار الجملة للشركات والأفراد.\n\n—\nVisit our warehouse in Ajman 🌴\nIndustrial Area 2 – Al Hassan Bin Al Haytham Street\nWholesale prices for businesses and individuals.\n\n📲 اطلب عرض سعر على الواتساب | Request a quote on WhatsApp:\nhttps://wa.me/97167436024\n\n🤝 الكميات الكبيرة والتعاون التجاري | Bulk & B2B:\nhttps://wa.me/971508886421\n\n@algazaltradingest\n\n#تغليف #عجمان_الصناعية #اسعار_الجملة #AjmanWarehouse #WholesaleUAE",
+  "dueAt": "2026-12-10T16:00:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-11-28T16:16:50.255Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g04-post-visit-warehouse.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g04-post-visit-warehouse.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "زورونا في المستودع - عجمان الصناعية 2",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "6b104539dc71520ecd54b77f",
+  "status": "scheduled",
+  "allowedActions": [
+   "publishPostNow",
+   "updatePost",
+   "movePostToDraft",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink",
+   "createPostRecurrence"
+  ],
+  "via": "buffer",
+  "text": "",
+  "dueAt": "2026-12-10T16:20:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-12-02T16:20:09.076Z",
+  "channelId": "6b0aeb778541f09ecbd404a6",
+  "channelService": "instagram",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "__typename": "ImageAsset",
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g04-post-visit-warehouse.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/algazaltrading/gazal-social/main/images/general/g04-post-visit-warehouse.jpg",
+    "image": {
+     "width": 1080,
+     "height": 1080,
+     "altText": "زورونا في المستودع",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": [
+      {
+       "handle": "algazaltradingest",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ }
+]
