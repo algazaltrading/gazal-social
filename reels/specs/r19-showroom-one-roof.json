@@ -1,0 +1,13 @@
+{
+ "name": "r19-showroom-one-roof",
+ "music": "audio/track3.m4a",
+ "builder": "tools/premium_reel.py",
+ "scenes": [
+  {"type": "hook", "img": "images/showroom/showroom_94.jpg", "title": "عندك مطعم أو مخبز؟", "sub": "تغليفك كله تحت سقف واحد", "dur": 2.4},
+  {"type": "photo", "img": "images/showroom/showroom_88.jpg", "title": "علب ألمنيوم وبلاستيك", "sub": "لكل وجبة وكل توصيل", "dur": 2.2},
+  {"type": "photo", "img": "images/showroom/showroom_87.jpg", "title": "قصدير ونايلون تغليف", "sub": "آمن للأكل وبكل المقاسات", "dur": 2.2},
+  {"type": "photo", "img": "images/plates-enh/baklava_oval.jpg", "title": "صحون عرض ذهبية", "sub": "تخصصنا الصحن… والحلا عليك", "dur": 2.3},
+  {"type": "photo", "img": "images/showroom/showroom_93.jpg", "title": "أكواب ورولات ومستلزمات", "sub": "بالجملة ولكل الإمارات", "dur": 2.2},
+  {"type": "cta", "title": "زورونا في عجمان – الصناعية 2", "sub": "الاثنين – السبت · 8 ص – 5 م", "button": "راسلنا واتساب", "dur": 3.0}
+ ]
+}
